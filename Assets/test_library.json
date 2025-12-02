@@ -1,0 +1,44 @@
+[
+  {
+    "Author": "Роберт Мартін",
+    "Title": "Чистий код",
+    "Faculty": "ФІТ",
+    "Department": "ІПЗ",
+    "Year": 2019
+  },
+  {
+    "Author": "Ендрю Таненбаум",
+    "Title": "Комп'ютерні мережі",
+    "Faculty": "ФЕЛ",
+    "Department": "ТК",
+    "Year": 2020
+  },
+  {
+    "Author": "Дональд Кнут",
+    "Title": "Мистецтво програмування",
+    "Faculty": "ФПМ",
+    "Department": "ПМА",
+    "Year": 2018
+  },
+  {
+    "Author": "Джеффрі Ріхтер",
+    "Title": "CLR via C#",
+    "Faculty": "ФІТ",
+    "Department": "ІПЗ",
+    "Year": 2021
+  },
+  {
+    "Author": "Тарас Шевченко",
+    "Title": "Кобзар",
+    "Faculty": "ФЛ",
+    "Department": "Укр. літ.",
+    "Year": 2015
+  },
+  {
+    "Author": "Стівен Кінг",
+    "Title": "Сяйво",
+    "Faculty": "ФЛ",
+    "Department": "Іноз. літ.",
+    "Year": 1977
+  }
+]
