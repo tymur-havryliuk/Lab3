@@ -33,12 +33,10 @@ namespace Lab3.Services
             {
                 using (FileStream openStream = File.OpenRead(path))
                 {
-                    // Читаємо як список об'єктів (словників object)
                     var rawList = await JsonSerializer.DeserializeAsync<List<Dictionary<string, object>>>(openStream);
                     
                     if (rawList == null) return new List<Dictionary<string, string>>();
 
-                    // Конвертуємо значення в string, щоб не мати проблем з JsonElement
                     var result = new List<Dictionary<string, string>>();
                     foreach (var item in rawList)
                     {
