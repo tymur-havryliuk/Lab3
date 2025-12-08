@@ -8,7 +8,6 @@ using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 using Lab3.Services;
 using Lab3.Views;
-using ReactiveUI;
 
 namespace Lab3.ViewModels
 {
@@ -38,7 +37,6 @@ namespace Lab3.ViewModels
             AddCommand = new RelayCommand(async _ => await AddItem());
             EditCommand = new RelayCommand(async _ => await EditItem());
             DeleteCommand = new RelayCommand(_ => DeleteItem());
-            AboutCommand = new RelayCommand(async _ => await ShowAbout());
             ClearSearchCommand = new RelayCommand(_ => ClearSearch());
         }
 
@@ -53,8 +51,6 @@ namespace Lab3.ViewModels
             get => _selectedItem;
             set => RaiseAndSetIfChanged(ref _selectedItem, value);
         }
-
-        // --- ЛОГІКА ---
 
         private async Task LoadData()
         {
@@ -150,7 +146,6 @@ namespace Lab3.ViewModels
         private async Task AddItem()
         {
             if (OwnerWindow == null) return;
-            // Передаємо ключі, щоб знати, які поля створювати
             var vm = new ItemEditorViewModel(_currentKeys);
             var window = new ItemEditorWindow { DataContext = vm };
 
@@ -190,20 +185,12 @@ namespace Lab3.ViewModels
                 ApplyFilter();
             }
         }
-
-        private async Task ShowAbout()
-        {
-            if (OwnerWindow == null) return;
-            var window = new AboutWindow { DataContext = new AboutViewModel() };
-            await window.ShowDialog(OwnerWindow);
-        }
         
         public ICommand LoadCommand { get; }
         public ICommand SaveCommand { get; }
         public ICommand AddCommand { get; }
         public ICommand EditCommand { get; }
         public ICommand DeleteCommand { get; }
-        public ICommand AboutCommand { get; }
         public ICommand ClearSearchCommand { get; }
     }
 
